@@ -16,7 +16,7 @@ Air Piano is a computer vision project built with Python that enables users to p
 * OpenCV
 * MediaPipe
 * NumPy
-* Pygame (if used)
+* Pygame
 
 ## How It Works
 
